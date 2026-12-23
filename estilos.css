@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f7;
+    color: #222;
+    margin: 0;
+    padding: 25px 15px;
+}
+
+main {
+    max-width: 630px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 24px 28px;
+    border: 1px solid #dadada;
+    border-radius: 7px;
+}
+
+header {
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+}
+
+nav {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    padding: 8px 12px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+h1 {
+    color: #1e3a8a;
+    font-size: 22px;
+    margin: 0 0 4px 0;
+}
+
+h2 {
+    color: #1e3a8a;
+    font-size: 17px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin: 4px 0;
+    color: #374151;
+}
+
+.resumen-box {
+    background-color: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 11px;
+    margin-bottom: 4px;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #1e40af;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e3a8a;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #e2e8f0;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #1e3a8a;
+}
+
+.caja-error {
+    background-color: #fef2f2;
+    border-left: 4px solid #dc2626;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    color: #991b1b;
+}
+
+.caja-exito {
+    background-color: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    color: #166534;
+}
+
+.aviso {
+    background-color: #fff7ed;
+    border-left: 4px solid #ea580c;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    color: #9a3412;
+}
+
+.lista {
+    margin-top: 20px;
+    border-top: 2px solid #e5e7eb;
+    padding-top: 12px;
+}
+
+a {
+    color: #1e40af;
+    text-decoration: none;
+    font-weight: bold;
+}

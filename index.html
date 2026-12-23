@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Fundación Familia de Familias - Bodega</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Fundación Familia de Familias</h1>
+            <p>Sistema de Gestión de Inventarios — Control de Bodega</p>
+        </header>
+
+        <nav>
+            <a href="/inventario/bienes">Registro de Donaciones</a> |
+            <a href="/inventario/bienvenida?usuario=Victor">Bienvenida</a> |
+            <a href="/inventario/ciclo">Actividad</a>
+        </nav>
+
+        <section class="resumen-box">
+            <h2>Resumen actual</h2>
+            <p id="infoResumen">Cargando datos...</p>
+        </section>
+
+
+        <section>
+            <h2>Ingreso rápido en bodega</h2>
+            <p id="alertaApi" hidden></p>
+
+            <form id="formularioApi">
+                <label for="txtCodigo">Código del bien:</label>
+                <input type="text" id="txtCodigo" placeholder="Ej. INV-2026-05" required>
+
+                <label for="txtNombre">Descripción del bien:</label>
+                <input type="text" id="txtNombre" placeholder="Ej. Pañales o Leche en polvo" required>
+
+                <label for="selCategoria">Categoría:</label>
+                <select id="selCategoria">
+                    <option value="Alimentos">Alimentos no perecibles</option>
+                    <option value="Higiene">Insumos de higiene</option>
+                    <option value="Vestimenta">Vestimenta y abrigo</option>
+                </select>
+
+                <label for="numCantidad">Cantidad recibida:</label>
+                <input type="number" id="numCantidad" placeholder="Ej. 12" required>
+
+                <button type="submit">Guardar donación</button>
+            </form>
+        </section>
+
+        <section class="lista">
+            <h2>Bienes disponibles en bodega</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Descripción</th>
+                        <th>Categoría</th>
+                        <th>Cantidad</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpoBienes">
+                    <tr><td colspan="4">Cargando...</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="api.js"></script>
+</body>
+</html>
